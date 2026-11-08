@@ -526,3 +526,7 @@ body {
   .offer-block { padding: 40px 24px; margin: 52px 0; }
   .lead-fields { grid-template-columns: 1fr; }
 }
+
+/* inline links in body copy */
+.page section p a { color: var(--brass); text-decoration: none; border-bottom: 1px solid rgba(168,135,77,0.4); transition: border-color 0.25s; }
+.page section p a:hover { border-color: var(--brass); }
