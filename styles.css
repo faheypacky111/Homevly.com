@@ -530,3 +530,35 @@ body {
 /* inline links in body copy */
 .page section p a { color: var(--brass); text-decoration: none; border-bottom: 1px solid rgba(168,135,77,0.4); transition: border-color 0.25s; }
 .page section p a:hover { border-color: var(--brass); }
+
+.bar-fb { width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line-dark); border-radius: 50%; font-family: 'Fraunces', serif; }
+
+/* touch targets (44px minimum) */
+.bar-nav a:not(.bar-cta):not(.bar-fb) { padding: 12px 0; }
+.bar-fb { width: 44px !important; height: 44px !important; }
+.bar-cta { padding: 13px 22px !important; }
+.contact-row a { display: inline-block; padding: 10px 0; }
+.page section p a { display: inline-block; padding: 6px 0; }
+
+/* mobile menu */
+.menu-btn { display: none; width: 44px; height: 44px; background: none; border: 1px solid rgba(246,243,236,0.18); border-radius: 50%; cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
+.menu-btn span { width: 16px; height: 1.5px; background: #F6F3EC; transition: transform .25s; }
+.menu-btn.open span:first-child { transform: translateY(3.25px) rotate(45deg); }
+.menu-btn.open span:last-child { transform: translateY(-3.25px) rotate(-45deg); }
+.mmenu { background: #16291E; border-top: 1px solid rgba(246,243,236,0.10); padding: 8px 24px 20px; position: relative; z-index: 20; }
+.mmenu a { display: block; padding: 15px 0; border-bottom: 1px solid rgba(246,243,236,0.08); color: #F6F3EC; text-decoration: none; font-family: 'Fraunces', serif; font-size: 20px; }
+.mmenu a:last-child { border-bottom: none; }
+.mmenu[hidden] { display: none; }
+@media (min-width: 961px) { .mmenu { display: none !important; } }
+
+@media (max-width: 960px) {
+  .bar { flex-wrap: nowrap; padding: 16px 24px; }
+  .bar-nav { flex-wrap: nowrap; gap: 10px; }
+  .bar-nav a:not(.bar-cta):not(.bar-fb) { display: none; }
+  .bar-nav .menu-btn { display: inline-flex; }
+}
+@media (max-width: 480px) {
+  .bar { padding: 14px 18px; }
+  .bar-nav .bar-fb { display: none !important; }
+  .bar-cta { padding: 12px 16px !important; }
+}

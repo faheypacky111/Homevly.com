@@ -4,30 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0F1F16">
-<title>Homevly | A Real Estate Solution Company</title>
-<meta name="description" content="Sell your home the easy way. Homevly buys houses for cash across Milwaukee, Madison, and Southern Wisconsin. Fair offers in 24 hours, close in as little as 7 days.">
-<meta name="keywords" content="sell house fast Wisconsin, cash home buyers Milwaukee, cash home buyers Madison, we buy houses Wisconsin, sell my home fast, cash offer home">
+<title>Homevly | Sell Your Wisconsin House As-Is for Cash</title>
+<meta name="description" content="Sell your Southern Wisconsin home as-is for cash. Written offer in 24 hours, no fees or repairs, close in as few as 7 days. Milwaukee, Madison and nearby.">
+<meta name="keywords" content="sell my house fast Milwaukee, cash home buyers Wisconsin, we buy houses Madison, sell house as-is Wisconsin, cash offer for my house">
 <meta name="author" content="Homevly">
 <link rel="canonical" href="https://homevly.com/">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-
-<!-- Open Graph / Facebook -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://homevly.com/">
-<meta property="og:title" content="Homevly | A Real Estate Solution Company">
-<meta property="og:description" content="Sell your home the easy way. Fair cash offers in 24 hours across Southern Wisconsin. No agents, no fees, no stress.">
+<meta property="og:title" content="Homevly | Sell Your Wisconsin House As-Is for Cash">
+<meta property="og:description" content="Sell your Southern Wisconsin home as-is for cash. Written offer in 24 hours, no fees or repairs, close in as few as 7 days. Milwaukee, Madison and nearby.">
 <meta property="og:image" content="https://homevly.com/apple-touch-icon.png">
 <meta property="og:site_name" content="Homevly">
-
-<!-- Twitter / X -->
 <meta name="twitter:card" content="summary">
 <meta name="twitter:url" content="https://homevly.com/">
-<meta name="twitter:title" content="Homevly | A Real Estate Solution Company">
-<meta name="twitter:description" content="Sell your home the easy way. Fair cash offers in 24 hours across Southern Wisconsin.">
+<meta name="twitter:title" content="Homevly | Sell Your Wisconsin House As-Is for Cash">
+<meta name="twitter:description" content="Sell your Southern Wisconsin home as-is for cash. Written offer in 24 hours, no fees or repairs, close in as few as 7 days. Milwaukee, Madison and nearby.">
 <meta name="twitter:image" content="https://homevly.com/apple-touch-icon.png">
-
-<!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SFZNZRYNF2"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -35,516 +29,6 @@
   gtag('js', new Date());
   gtag('config', 'G-SFZNZRYNF2');
 </script>
-
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-<style>
-:root {
-  --pine: #0F1F16;
-  --pine-2: #16291E;
-  --brass: #A8874D;
-  --brass-bright: #C9AB70;
-  --parchment: #F6F3EC;
-  --paper: #FFFFFF;
-  --ink: #22291F;
-  --ink-soft: #5C665C;
-  --line: rgba(34, 41, 31, 0.13);
-  --line-dark: rgba(246, 243, 236, 0.14);
-}
-
-* { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-
-body {
-  font-family: 'Outfit', sans-serif;
-  background: var(--parchment);
-  color: var(--ink);
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-}
-
-/* ═══════ THE STANDING OFFER - fixed left panel ═══════ */
-.offer-panel {
-  position: relative;
-  width: 100%;
-  min-height: 88vh;
-  background: var(--pine);
-  display: flex;
-  flex-direction: column;
-  padding: 36px 56px 56px;
-  overflow: hidden;
-}
-
-/* ambient brass glow - slow drift */
-.offer-panel::before {
-  content: '';
-  position: absolute;
-  width: 560px; height: 560px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(168, 135, 77, 0.16) 0%, transparent 65%);
-  top: -160px; right: -180px;
-  animation: drift 14s ease-in-out infinite alternate;
-  pointer-events: none;
-}
-
-@keyframes drift {
-  from { transform: translate(0, 0); }
-  to { transform: translate(-70px, 90px); }
-}
-
-.panel-brand {
-  font-family: 'Fraunces', serif;
-  font-weight: 500;
-  font-size: 26px;
-  color: var(--parchment);
-  text-decoration: none;
-  letter-spacing: 0.2px;
-  position: relative;
-}
-
-.panel-brand span { color: var(--brass-bright); }
-
-.panel-core { position: relative; max-width: 520px; width: 100%; margin: auto; padding: 48px 0; }
-
-.panel-top {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  flex-wrap: wrap;
-}
-
-.offer-panel .record-nav {
-  padding: 0;
-  margin: 0;
-  max-width: none;
-}
-
-.offer-panel .record-nav a { color: rgba(246, 243, 236, 0.65); }
-.offer-panel .record-nav a:hover { color: var(--brass-bright); }
-
-.panel-core h1 {
-  font-family: 'Fraunces', serif;
-  font-weight: 300;
-  font-size: clamp(40px, 3.7vw, 58px);
-  line-height: 1.12;
-  letter-spacing: -0.4px;
-  color: var(--parchment);
-  margin-bottom: 22px;
-  animation: rise 0.9s 0.2s cubic-bezier(0.2, 0.7, 0.3, 1) both;
-}
-
-.panel-core h1 em {
-  font-style: italic;
-  font-weight: 300;
-  color: var(--brass-bright);
-}
-
-.panel-sub {
-  font-size: 15.5px;
-  font-weight: 300;
-  color: rgba(246, 243, 236, 0.62);
-  line-height: 1.75;
-  margin-bottom: 38px;
-  animation: rise 0.9s 0.3s cubic-bezier(0.2, 0.7, 0.3, 1) both;
-}
-
-/* form */
-.offer-form { animation: rise 0.9s 0.4s cubic-bezier(0.2, 0.7, 0.3, 1) both; }
-
-.address-form { display: flex; flex-direction: column; gap: 12px; }
-
-.address-input-wrap {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 16px 18px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--line-dark);
-  border-radius: 5px;
-  transition: border-color 0.25s ease, box-shadow 0.25s ease;
-}
-
-.address-input-wrap:focus-within {
-  border-color: var(--brass);
-  box-shadow: 0 0 0 3px rgba(168, 135, 77, 0.14);
-}
-
-.address-input-wrap svg { width: 17px; height: 17px; color: var(--brass-bright); flex-shrink: 0; }
-
-.address-input {
-  flex: 1;
-  border: none;
-  outline: none;
-  background: transparent;
-  font-family: 'Outfit', sans-serif;
-  font-size: 16px;
-  color: var(--parchment);
-}
-
-.address-input::placeholder { color: rgba(246, 243, 236, 0.38); }
-.address-input.error { color: #E0A49C; }
-
-.btn-primary {
-  padding: 16px 32px;
-  background: var(--brass);
-  color: #fff;
-  border: none;
-  border-radius: 5px;
-  font-family: 'Outfit', sans-serif;
-  font-size: 12.5px;
-  font-weight: 600;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  cursor: pointer;
-  transition: background 0.25s ease;
-}
-
-.btn-primary:hover { background: var(--brass-bright); }
-.btn-primary:disabled { opacity: 0.6; cursor: default; }
-
-.lead-step-2 { display: none; flex-direction: column; gap: 12px; animation: rise 0.5s ease-out both; }
-.lead-step-2.show { display: flex; }
-.lead-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-
-.lead-field {
-  width: 100%;
-  padding: 15px 18px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--line-dark);
-  border-radius: 5px;
-  font-family: 'Outfit', sans-serif;
-  font-size: 16px;
-  color: var(--parchment);
-  outline: none;
-  transition: border-color 0.25s ease;
-}
-
-.lead-field::placeholder { color: rgba(246, 243, 236, 0.38); }
-.lead-field:focus { border-color: var(--brass); }
-.lead-field.error { border-color: #C46A5C; }
-
-.lead-address-confirm {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 13px;
-  color: rgba(246, 243, 236, 0.55);
-  letter-spacing: 0.2px;
-}
-
-.lead-address-confirm svg { width: 14px; height: 14px; color: var(--brass-bright); }
-
-.lead-success {
-  display: none;
-  align-items: center;
-  gap: 12px;
-  padding: 18px 20px;
-  border: 1px solid rgba(201, 171, 112, 0.5);
-  border-radius: 5px;
-  background: rgba(168, 135, 77, 0.10);
-  font-size: 14.5px;
-  color: var(--parchment);
-  animation: rise 0.4s ease-out both;
-}
-
-.lead-success.show { display: flex; }
-.lead-success svg { flex-shrink: 0; color: var(--brass-bright); width: 20px; height: 20px; }
-
-.panel-trust {
-  margin-top: 26px;
-  font-size: 13px;
-  font-weight: 300;
-  color: rgba(246, 243, 236, 0.45);
-  letter-spacing: 0.3px;
-  animation: rise 0.9s 0.5s cubic-bezier(0.2, 0.7, 0.3, 1) both;
-}
-
-.panel-trust b { color: var(--brass-bright); font-weight: 400; letter-spacing: 3px; margin-right: 10px; }
-
-.panel-fb {
-  width: 32px; height: 32px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid var(--line-dark);
-  border-radius: 50%;
-  font-family: 'Fraunces', serif;
-  font-size: 14px;
-}
-
-/* ═══════ RIGHT COLUMN - the record ═══════ */
-.record {
-  padding: 32px 44px 0;
-}
-
-.record-nav {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 30px;
-  padding-bottom: 40px;
-  max-width: 620px;
-  margin: 0 auto;
-}
-
-.record-nav a {
-  font-size: 13px;
-  font-weight: 500;
-  letter-spacing: 0.4px;
-  color: var(--ink-soft);
-  text-decoration: none;
-  transition: color 0.25s;
-}
-
-.record-nav a:hover { color: var(--brass); }
-
-.record section {
-  padding: 72px 0;
-  border-top: 1px solid var(--line);
-  max-width: 620px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.record section:first-of-type { border-top: none; padding-top: 40px; }
-
-.record-label {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: var(--brass);
-  margin-bottom: 40px;
-}
-
-/* ledger steps */
-.ledger-row {
-  display: grid;
-  grid-template-columns: 90px 1fr;
-  gap: 28px;
-  padding: 30px 0;
-  border-bottom: 1px solid var(--line);
-  align-items: baseline;
-}
-
-.ledger-row:last-child { border-bottom: none; }
-
-.ledger-num {
-  font-family: 'Fraunces', serif;
-  font-weight: 300;
-  font-style: italic;
-  font-size: 44px;
-  color: var(--brass);
-  line-height: 1;
-}
-
-.ledger-row h3 {
-  font-family: 'Fraunces', serif;
-  font-weight: 500;
-  font-size: 21px;
-  color: var(--ink);
-  margin-bottom: 6px;
-}
-
-.ledger-row p { font-size: 14.5px; font-weight: 300; color: var(--ink-soft); }
-
-/* difference list */
-.diff-row {
-  display: flex;
-  align-items: baseline;
-  gap: 18px;
-  padding: 17px 0;
-  border-bottom: 1px solid var(--line);
-  font-size: 16px;
-  font-weight: 300;
-  color: var(--ink);
-}
-
-.diff-row:last-child { border-bottom: none; }
-
-.diff-row::before {
-  content: '';
-  width: 18px;
-  height: 1px;
-  background: var(--brass);
-  flex-shrink: 0;
-  align-self: center;
-}
-
-/* pull quote */
-.pull-quote {
-  font-family: 'Fraunces', serif;
-  font-weight: 300;
-  font-style: italic;
-  font-size: clamp(24px, 2.3vw, 31px);
-  line-height: 1.45;
-  color: var(--ink);
-  margin-bottom: 24px;
-}
-
-.pull-quote::before { content: '“'; color: var(--brass); }
-.pull-quote::after { content: '”'; color: var(--brass); }
-
-.quote-attr {
-  font-size: 13px;
-  font-weight: 500;
-  letter-spacing: 1.6px;
-  text-transform: uppercase;
-  color: var(--ink-soft);
-}
-
-.quote-attr b { color: var(--brass); font-weight: 500; }
-
-.quote-more {
-  display: inline-block;
-  margin-top: 26px;
-  font-size: 13.5px;
-  color: var(--ink-soft);
-  text-decoration: none;
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 3px;
-  transition: color 0.25s, border-color 0.25s;
-}
-
-.quote-more:hover { color: var(--brass); border-color: var(--brass); }
-
-/* situations */
-.situation {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 24px 0;
-  border-bottom: 1px solid var(--line);
-  text-decoration: none;
-  transition: padding-left 0.3s ease;
-}
-
-.situation:last-of-type { border-bottom: none; }
-.situation:hover { padding-left: 10px; }
-
-.situation h3 {
-  font-family: 'Fraunces', serif;
-  font-weight: 400;
-  font-size: 22px;
-  color: var(--ink);
-  transition: color 0.25s;
-}
-
-.situation:hover h3 { color: var(--brass); }
-
-.situation span {
-  font-family: 'Fraunces', serif;
-  font-size: 22px;
-  color: var(--brass);
-}
-
-/* footer */
-.record-foot {
-  border-top: 1px solid var(--line);
-  padding: 44px 0 40px;
-  max-width: 620px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.record-foot .cols {
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 24px;
-  margin-bottom: 32px;
-}
-
-.record-foot a {
-  display: block;
-  font-size: 13.5px;
-  font-weight: 300;
-  color: var(--ink-soft);
-  text-decoration: none;
-  margin-bottom: 10px;
-  transition: color 0.25s;
-}
-
-.record-foot a:hover { color: var(--brass); }
-
-.record-foot h4 {
-  font-size: 10.5px;
-  font-weight: 600;
-  letter-spacing: 2.4px;
-  text-transform: uppercase;
-  color: var(--brass);
-  margin-bottom: 16px;
-}
-
-.record-foot .fine {
-  font-size: 12px;
-  font-weight: 300;
-  color: var(--ink-soft);
-  opacity: 0.75;
-}
-
-/* scroll reveal */
-.reveal { opacity: 0; transform: translateY(26px); transition: opacity 0.7s cubic-bezier(0.2,0.7,0.3,1), transform 0.7s cubic-bezier(0.2,0.7,0.3,1); }
-.reveal.in-view { opacity: 1; transform: none; }
-
-@keyframes rise {
-  from { opacity: 0; transform: translateY(22px); }
-  to { opacity: 1; transform: none; }
-}
-
-/* a11y */
-.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
-*:focus { outline: none; }
-*:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; border-radius: 3px; }
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
-  .reveal { opacity: 1; transform: none; }
-}
-
-@media print {
-  .offer-panel { position: static; width: auto; background: white; }
-  .offer-panel::before { display: none; }
-  .record { margin-left: 0; }
-  body { background: white; color: black; }
-}
-
-/* ═══════ RESPONSIVE ═══════ */
-@media (max-width: 1240px) {
-  .offer-panel { padding: 32px 38px 32px; }
-}
-
-@media (max-width: 980px) {
-  .offer-panel {
-    min-height: auto;
-    padding: 28px 24px 36px;
-    gap: 40px;
-  }
-  .panel-core { margin: 20px auto; }
-  .record { padding: 8px 24px 0; }
-  .record-nav { gap: 18px; }
-  .record-nav a { padding: 8px 0; }
-  .record section { padding: 52px 0; }
-  .ledger-row { grid-template-columns: 64px 1fr; gap: 18px; }
-  .ledger-num { font-size: 34px; }
-  .lead-fields { grid-template-columns: 1fr; }
-}
-
-@media (max-width: 480px) {
-  .offer-panel { padding: 24px 18px 32px; }
-  .panel-core h1 { font-size: clamp(34px, 9vw, 44px); }
-  .record { padding: 4px 18px 0; }
-  .pull-quote { font-size: 22px; }
-  .situation h3 { font-size: 19px; }
-}
-</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -553,11 +37,27 @@ body {
   "url": "https://homevly.com/",
   "email": "info@homevly.com",
   "image": "https://homevly.com/apple-touch-icon.png",
-  "description": "Homevly buys houses for cash across Southern Wisconsin. Fair offers in 24 hours, close in as little as 7 days. No agents, no fees, no repairs.",
+  "description": "Sell your Southern Wisconsin home as-is for cash. Written offer in 24 hours, no fees or repairs, close in as few as 7 days. Milwaukee, Madison and nearby.",
   "areaServed": [
     {
       "@type": "City",
       "name": "Milwaukee",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Wisconsin"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "West Allis",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Wisconsin"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Wauwatosa",
       "containedInPlace": {
         "@type": "State",
         "name": "Wisconsin"
@@ -609,233 +109,670 @@ body {
   ]
 }
 </script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root {
+  --pine: #0F1F16;
+  --pine-2: #16291E;
+  --brass: #A8874D;
+  --brass-bright: #C9AB70;
+  --parchment: #F6F3EC;
+  --paper: #FFFFFF;
+  --ink: #22291F;
+  --ink-soft: #5C665C;
+  --line: rgba(34, 41, 31, 0.13);
+  --line-dark: rgba(246, 243, 236, 0.14);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Outfit', sans-serif; background: var(--parchment); color: var(--ink); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 40px; }
+.label { font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--brass); margin-bottom: 18px; }
+h2.title { font-family: 'Fraunces', serif; font-weight: 300; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.15; color: var(--ink); margin-bottom: 16px; }
+h2.title em { font-style: italic; color: var(--brass); }
+.lead { font-size: 16.5px; font-weight: 300; color: var(--ink-soft); max-width: 620px; line-height: 1.75; }
+section.block { padding: 96px 0; border-top: 1px solid var(--line); }
+
+/* ── HERO ── */
+.hero { background: var(--pine); position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(circle, rgba(168,135,77,0.16) 0%, transparent 65%); top: -200px; right: -160px; animation: drift 14s ease-in-out infinite alternate; pointer-events: none; }
+@keyframes drift { from { transform: translate(0,0); } to { transform: translate(-80px, 90px); } }
+.topbar { display: flex; align-items: center; justify-content: space-between; padding: 28px 0; position: relative; flex-wrap: wrap; gap: 18px; }
+.brand { font-family: 'Fraunces', serif; font-weight: 500; font-size: 26px; color: var(--parchment); text-decoration: none; }
+.brand span { color: var(--brass-bright); }
+.nav { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
+.nav a { font-size: 13px; font-weight: 500; color: rgba(246,243,236,0.65); text-decoration: none; transition: color .25s; }
+.nav a:hover { color: var(--brass-bright); }
+.nav .nav-cta { padding: 9px 18px; background: var(--brass); color: #fff; border-radius: 5px; font-size: 11.5px; font-weight: 600; letter-spacing: 1.6px; text-transform: uppercase; }
+.nav .nav-cta:hover { background: var(--brass-bright); color: #fff; }
+.nav .fb { width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line-dark); border-radius: 50%; font-family: 'Fraunces', serif; }
+.hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 72px; align-items: center; padding: 64px 0 104px; position: relative; }
+.hero h1 { font-family: 'Fraunces', serif; font-weight: 300; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.1; color: var(--parchment); margin-bottom: 22px; animation: rise .9s .1s cubic-bezier(.2,.7,.3,1) both; }
+.hero h1 em { font-style: italic; color: var(--brass-bright); }
+.hero-sub { font-size: 16.5px; font-weight: 300; color: rgba(246,243,236,0.66); line-height: 1.75; max-width: 500px; margin-bottom: 30px; animation: rise .9s .2s cubic-bezier(.2,.7,.3,1) both; }
+.hero-points { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; max-width: 480px; animation: rise .9s .3s cubic-bezier(.2,.7,.3,1) both; }
+.hero-points li { display: flex; align-items: center; gap: 12px; font-size: 14px; color: rgba(246,243,236,0.82); }
+.hero-points li::before { content: ''; width: 16px; height: 1px; background: var(--brass-bright); flex-shrink: 0; }
+
+/* form card */
+.form-card { background: var(--paper); border-radius: 8px; border-top: 3px solid var(--brass); padding: 38px 36px 32px; box-shadow: 0 30px 60px -24px rgba(0,0,0,0.45); animation: rise 1s .35s cubic-bezier(.2,.7,.3,1) both; }
+.form-card h3 { font-family: 'Fraunces', serif; font-weight: 400; font-size: 25px; color: var(--ink); margin-bottom: 4px; }
+.step-note { font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--brass); margin-bottom: 22px; }
+.progress { height: 3px; background: var(--line); border-radius: 2px; margin-bottom: 24px; overflow: hidden; }
+.progress div { height: 100%; width: 50%; background: var(--brass); transition: width .4s ease; }
+.field { width: 100%; padding: 15px 16px; border: 1px solid var(--line); border-radius: 5px; font-family: 'Outfit', sans-serif; font-size: 16px; color: var(--ink); background: var(--parchment); outline: none; transition: border-color .25s; margin-bottom: 12px; }
+.field:focus { border-color: var(--brass); }
+.field.error { border-color: #C46A5C; }
+.btn { width: 100%; padding: 16px; background: var(--pine); color: var(--parchment); border: none; border-radius: 5px; font-family: 'Outfit', sans-serif; font-size: 12.5px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; transition: background .25s; }
+.btn:hover { background: var(--pine-2); }
+.btn.gold { background: var(--brass); color: #fff; }
+.btn.gold:hover { background: var(--brass-bright); }
+.btn:disabled { opacity: .6; }
+.btn-row { display: flex; gap: 10px; }
+.btn-ghost { flex: 0 0 auto; width: auto; padding: 16px 20px; background: transparent; color: var(--ink-soft); border: 1px solid var(--line); }
+.btn-ghost:hover { background: var(--parchment); }
+.safe { font-size: 12.5px; color: var(--ink-soft); text-align: center; margin-top: 14px; }
+.step2, .done { display: none; }
+.done { text-align: center; padding: 24px 0 8px; }
+.done h4 { font-family: 'Fraunces', serif; font-weight: 400; font-size: 23px; margin-bottom: 8px; }
+.done p { font-size: 14.5px; color: var(--ink-soft); }
+
+/* ── PROCESS ── */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 52px; border-top: 1px solid var(--line); }
+.step { padding: 36px 32px 8px 0; }
+.step + .step { padding-left: 32px; border-left: 1px solid var(--line); }
+.step-num { font-family: 'Fraunces', serif; font-style: italic; font-weight: 300; font-size: 46px; color: var(--brass); line-height: 1; margin-bottom: 20px; }
+.step h3 { font-family: 'Fraunces', serif; font-weight: 500; font-size: 21px; margin-bottom: 10px; }
+.step p { font-size: 15px; font-weight: 300; color: var(--ink-soft); line-height: 1.75; }
+.text-link { display: inline-block; margin-top: 40px; font-size: 13px; font-weight: 600; letter-spacing: 1.8px; text-transform: uppercase; color: var(--brass); text-decoration: none; border-bottom: 1px solid var(--brass); padding-bottom: 4px; }
+
+/* ── SITUATIONS ── */
+.sit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; margin-top: 52px; }
+.sit { padding: 34px 0; border-top: 1px solid var(--line); }
+.sit h3 { font-family: 'Fraunces', serif; font-weight: 400; font-size: 24px; margin-bottom: 10px; }
+.sit p { font-size: 15px; font-weight: 300; color: var(--ink-soft); line-height: 1.8; margin-bottom: 14px; }
+.sit a { font-size: 13px; font-weight: 500; color: var(--brass); text-decoration: none; }
+.sit a:hover { text-decoration: underline; }
+
+/* ── WHO YOU DEAL WITH (dark) ── */
+.dark { background: var(--pine); color: var(--parchment); }
+.dark h2.title { color: var(--parchment); }
+.dark .lead { color: rgba(246,243,236,0.65); }
+.dark .label { color: var(--brass-bright); }
+.direct { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: start; }
+.direct-list { list-style: none; }
+.direct-list li { padding: 20px 0; border-bottom: 1px solid var(--line-dark); font-size: 15.5px; font-weight: 300; color: rgba(246,243,236,0.82); display: flex; gap: 18px; }
+.direct-list li b { color: var(--brass-bright); font-weight: 500; font-family: 'Fraunces', serif; font-style: italic; min-width: 22px; }
+
+/* ── AREAS ── */
+.areas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 44px; }
+.area { display: flex; justify-content: space-between; align-items: center; padding: 22px 24px; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; text-decoration: none; transition: border-color .25s, transform .25s; }
+.area:hover { border-color: var(--brass); transform: translateY(-2px); }
+.area span { font-family: 'Fraunces', serif; font-size: 20px; color: var(--ink); }
+.area i { font-style: normal; color: var(--brass); }
+.areas-note { margin-top: 22px; font-size: 14.5px; color: var(--ink-soft); }
+
+/* ── BENEFITS ── */
+.benefits { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 52px; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.benefit { padding: 30px 26px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.benefit h4 { font-family: 'Fraunces', serif; font-weight: 500; font-size: 18px; margin-bottom: 8px; }
+.benefit p { font-size: 14px; font-weight: 300; color: var(--ink-soft); line-height: 1.7; }
+.benefit h4::before { content: ''; display: block; width: 24px; height: 1px; background: var(--brass); margin-bottom: 18px; }
+
+/* ── WHEN TO REACH OUT ── */
+.when { display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; margin-top: 44px; }
+.when div { padding: 28px 0; border-top: 1px solid var(--line); }
+.when h3 { font-family: 'Fraunces', serif; font-weight: 500; font-size: 19px; margin-bottom: 8px; }
+.when p { font-size: 15px; font-weight: 300; color: var(--ink-soft); line-height: 1.8; }
+
+/* ── FINAL CTA ── */
+.final { background: var(--pine); border-radius: 10px; border-top: 3px solid var(--brass); padding: 72px 56px; text-align: center; margin: 96px 0; position: relative; overflow: hidden; }
+.final h2 { font-family: 'Fraunces', serif; font-weight: 300; font-size: clamp(30px, 3.4vw, 44px); color: var(--parchment); margin-bottom: 14px; }
+.final h2 em { font-style: italic; color: var(--brass-bright); }
+.final p { font-size: 16px; font-weight: 300; color: rgba(246,243,236,0.65); max-width: 540px; margin: 0 auto 34px; }
+.final .btn { width: auto; padding: 17px 40px; display: inline-block; text-decoration: none; }
+
+/* ── FOOTER ── */
+footer { border-top: 1px solid var(--line); padding: 52px 0 44px; }
+.fcols { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 28px; margin-bottom: 34px; }
+.fcols h4 { font-size: 10.5px; font-weight: 600; letter-spacing: 2.4px; text-transform: uppercase; color: var(--brass); margin-bottom: 16px; }
+.fcols a { display: block; font-size: 13.5px; font-weight: 300; color: var(--ink-soft); text-decoration: none; margin-bottom: 10px; }
+.fcols a:hover { color: var(--brass); }
+.fine { font-size: 12px; color: var(--ink-soft); opacity: .75; }
+
+.reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s cubic-bezier(.2,.7,.3,1), transform .7s cubic-bezier(.2,.7,.3,1); }
+.reveal.in { opacity: 1; transform: none; }
+@keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+*:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
+
+
+/* section head */
+.sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; flex-wrap: wrap; }
+.sec-head .title { margin-bottom: 0; }
+.sec-head .lead { font-size: 15px; max-width: 280px; }
+
+/* situation board */
+.sit-board { display: grid; grid-template-columns: 340px 1fr; margin-top: 48px; background: var(--paper); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; min-height: 460px; }
+.sb-tabs { border-right: 1px solid var(--line); display: flex; flex-direction: column; }
+.sb-tab { display: flex; gap: 16px; align-items: flex-start; text-align: left; padding: 20px 24px; background: none; border: none; border-bottom: 1px solid var(--line); border-left: 3px solid transparent; cursor: pointer; font-family: inherit; transition: background .25s, border-color .25s; }
+.sb-tab:last-child { border-bottom: none; }
+.sb-tab:hover { background: var(--parchment); }
+.sb-tab.active { background: var(--parchment); border-left-color: var(--brass); }
+.sb-n { font-family: 'Fraunces', serif; font-style: italic; font-size: 15px; color: var(--brass); padding-top: 2px; }
+.sb-t b { display: block; font-family: 'Fraunces', serif; font-weight: 500; font-size: 17px; color: var(--ink); }
+.sb-t small { font-size: 12.5px; color: var(--ink-soft); }
+.sb-stage { position: relative; padding: 48px 52px; }
+.sb-panel { display: none; }
+.sb-panel.active { display: block; animation: rise .45s cubic-bezier(.2,.7,.3,1) both; }
+.sb-kicker { font-size: 11px; font-weight: 600; letter-spacing: 2.6px; text-transform: uppercase; color: var(--brass); margin-bottom: 14px; }
+.sb-panel h3 { font-family: 'Fraunces', serif; font-weight: 300; font-size: clamp(28px, 3vw, 38px); color: var(--ink); margin-bottom: 18px; }
+.sb-panel p { font-size: 16px; font-weight: 300; color: var(--ink-soft); line-height: 1.85; max-width: 560px; margin-bottom: 26px; }
+.sb-panel ul { list-style: none; border-top: 1px solid var(--line); max-width: 560px; margin-bottom: 32px; }
+.sb-panel li { padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 15px; display: flex; gap: 14px; align-items: center; }
+.sb-panel li::before { content: ''; width: 16px; height: 1px; background: var(--brass); flex-shrink: 0; }
+.sb-actions { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
+.sb-btn { width: auto; padding: 15px 28px; text-decoration: none; display: inline-block; }
+.sb-more { font-size: 14px; font-weight: 500; color: var(--brass); text-decoration: none; }
+.sb-more:hover { text-decoration: underline; }
+
+/* map board */
+.map-board { display: grid; grid-template-columns: 320px 1fr; margin-top: 48px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--paper); }
+.area-board { border-right: 1px solid var(--line); max-height: 540px; overflow-y: auto; }
+.ab-group h4 { position: sticky; top: 0; background: var(--paper); z-index: 2; font-size: 10.5px; font-weight: 600; letter-spacing: 2.4px; text-transform: uppercase; color: var(--brass); padding: 18px 24px 10px; border-bottom: 1px solid var(--line); }
+.ab-item { width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 13px 24px; background: none; border: none; border-bottom: 1px solid var(--line); cursor: pointer; font-family: inherit; text-align: left; transition: background .2s; }
+.ab-item:hover, .ab-item.active { background: var(--parchment); }
+.ab-item span { font-family: 'Fraunces', serif; font-size: 17px; color: var(--ink); }
+.ab-item em { font-style: normal; font-size: 11px; font-weight: 600; letter-spacing: 1.4px; text-transform: uppercase; color: var(--ink-soft); }
+.ab-item.has-page em { color: var(--brass); }
+.ab-item.active span { color: var(--brass); }
+.map-frame { position: relative; min-height: 540px; }
+#map { position: absolute; inset: 0; background: #EDE8DD; }
+.map-legend { position: absolute; left: 16px; bottom: 16px; z-index: 500; background: rgba(255,255,255,0.94); border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; display: flex; gap: 18px; font-size: 12px; color: var(--ink-soft); }
+.map-legend span { display: flex; align-items: center; gap: 8px; }
+.lg { width: 10px; height: 10px; border-radius: 50%; background: var(--pine); border: 2px solid var(--brass-bright); display: inline-block; }
+.lg-page { background: var(--brass); border-color: var(--paper); box-shadow: 0 0 0 1px var(--brass); }
+.areas-note { margin-top: 22px; font-size: 14.5px; color: var(--ink-soft); }
+.areas-note a { color: var(--brass); }
+
+/* map bubbles */
+.bubble { position: relative; }
+.bubble .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--pine); border: 2px solid var(--brass-bright); box-shadow: 0 2px 6px rgba(15,31,22,.35); transition: transform .25s; }
+.bubble.page .dot { width: 18px; height: 18px; background: var(--brass); border-color: #fff; }
+.bubble.page .dot::after { content: ''; position: absolute; inset: -7px; border-radius: 50%; border: 1px solid var(--brass); animation: ping 2.4s ease-out infinite; }
+.bubble.active .dot { transform: scale(1.35); }
+@keyframes ping { from { opacity: .9; transform: scale(.6); } to { opacity: 0; transform: scale(1.6); } }
+.leaflet-popup-content-wrapper { border-radius: 8px; box-shadow: 0 16px 40px -12px rgba(15,31,22,.35); border-top: 3px solid var(--brass); }
+.leaflet-popup-content { margin: 16px 18px; font-family: 'Outfit', sans-serif; }
+.pop h5 { font-family: 'Fraunces', serif; font-weight: 500; font-size: 19px; color: var(--ink); margin-bottom: 2px; }
+.pop small { font-size: 12px; color: var(--ink-soft); display: block; margin-bottom: 10px; }
+.pop a { font-size: 13px; font-weight: 600; color: var(--brass) !important; text-decoration: none; }
+.leaflet-container { font-family: 'Outfit', sans-serif; }
+.leaflet-control-attribution { font-size: 10px; }
+
+@media (max-width: 960px) {
+  .sit-board, .map-board { grid-template-columns: 1fr; }
+  .sb-tabs { flex-direction: row; overflow-x: auto; border-right: none; border-bottom: 1px solid var(--line); }
+  .sb-tab { flex: 0 0 auto; border-bottom: none; border-left: none; border-right: 1px solid var(--line); border-top: 3px solid transparent; }
+  .sb-tab.active { border-left-color: transparent; border-top-color: var(--brass); }
+  .sb-t small { display: none; }
+  .sb-stage { padding: 32px 24px; }
+  .area-board { border-right: none; border-bottom: 1px solid var(--line); max-height: 280px; }
+  .map-frame { min-height: 380px; }
+}
+@media (prefers-reduced-motion: reduce) { .bubble.page .dot::after { display: none; } }
+
+
+/* touch targets (44px minimum) */
+.nav a:not(.nav-cta):not(.fb) { padding: 12px 0; }
+.nav .fb { width: 44px; height: 44px; }
+.nav .nav-cta { padding: 13px 18px; }
+.text-link, .sb-more { display: inline-block; padding: 12px 0; }
+.sit a { display: inline-block; padding: 10px 0; }
+.ab-item { min-height: 48px; }
+.areas-note a { display: inline-block; padding: 10px 0; }
+
+
+/* mobile menu */
+.menu-btn { display: none; width: 44px; height: 44px; background: none; border: 1px solid rgba(246,243,236,0.18); border-radius: 50%; cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
+.menu-btn span { width: 16px; height: 1.5px; background: #F6F3EC; transition: transform .25s; }
+.menu-btn.open span:first-child { transform: translateY(3.25px) rotate(45deg); }
+.menu-btn.open span:last-child { transform: translateY(-3.25px) rotate(-45deg); }
+.mmenu { background: #16291E; border-top: 1px solid rgba(246,243,236,0.10); padding: 8px 24px 20px; position: relative; z-index: 20; }
+.mmenu a { display: block; padding: 15px 0; border-bottom: 1px solid rgba(246,243,236,0.08); color: #F6F3EC; text-decoration: none; font-family: 'Fraunces', serif; font-size: 20px; }
+.mmenu a:last-child { border-bottom: none; }
+.mmenu[hidden] { display: none; }
+@media (min-width: 961px) { .mmenu { display: none !important; } }
+
+@media (max-width: 960px) {
+  .nav a:not(.fb):not(.nav-cta) { display: none; }
+  .nav .menu-btn { display: inline-flex; }
+  .topbar { flex-wrap: nowrap; }
+  .mmenu { margin: 0 -40px; }
+  .hero-grid, .direct { grid-template-columns: 1fr; gap: 48px; }
+  .steps { grid-template-columns: 1fr; }
+  .step, .step + .step { padding: 30px 0 4px; border-left: none; border-top: 1px solid var(--line); }
+  .steps .step:first-child { border-top: none; }
+  .sit-grid, .when { grid-template-columns: 1fr; }
+  .areas { grid-template-columns: 1fr 1fr; }
+  .benefits { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .mmenu { margin: 0 -20px; }
+  .nav .fb { display: none; }
+  .nav { gap: 10px; }
+  .wrap { padding: 0 20px; }
+  section.block { padding: 64px 0; }
+  .hero-grid { padding: 32px 0 64px; }
+  .hero-points { grid-template-columns: 1fr; }
+  .form-card { padding: 30px 22px 26px; }
+  .areas, .benefits { grid-template-columns: 1fr; }
+  .final { padding: 52px 24px; margin: 64px 0; }
+  .nav { gap: 18px; }
+}
+</style>
 </head>
 <body>
 
-<!-- ═══════ THE STANDING OFFER ═══════ -->
-<aside class="offer-panel">
-  <div class="panel-top">
-    <a href="index.html" class="panel-brand" aria-label="Homevly home">Home<span>vly</span></a>
-    <nav class="record-nav" aria-label="Main navigation">
-      <a href="how-it-works.html">How It Works</a>
-      <a href="about.html">About</a>
-      <a href="reviews.html">Reviews</a>
-      <a href="faq.html">FAQ</a>
-      <a href="contact.html">Contact</a>
-      <a href="https://www.facebook.com/profile.php?id=61586917949416" target="_blank" rel="noopener noreferrer" class="panel-fb" aria-label="Homevly on Facebook"><span aria-hidden="true">f</span></a>
-    </nav>
-  </div>
-
-  <div class="panel-core">
-    <h1>Sell the house.<br><em>Keep your peace.</em></h1>
-    <p class="panel-sub">A fair cash offer within 24 hours. No fees, no repairs, no showings.</p>
-
-    <div class="offer-form">
-      <div class="address-form" id="hero-form">
-        <div class="address-input-wrap">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.4-6.5-10.5a6.5 6.5 0 0113 0C18.5 15.6 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.4"/></svg>
-          <input type="text" class="address-input" id="hero-address" placeholder="Enter your property address" aria-label="Property address">
-        </div>
-        <button class="btn-primary" onclick="showContactForm('hero')">Get My Cash Offer</button>
-      </div>
-
-      <div class="lead-step-2" id="hero-step2">
-        <div class="lead-address-confirm">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
-          <span id="hero-address-display"></span>
-        </div>
-        <div class="lead-fields">
-          <input type="text" class="lead-field" id="hero-name" placeholder="Full name" aria-label="Full name" autocomplete="name">
-          <input type="tel" class="lead-field" id="hero-phone" placeholder="Phone number" aria-label="Phone number" autocomplete="tel">
-        </div>
-        <input type="email" class="lead-field" id="hero-email" placeholder="Email address (optional)" aria-label="Email address (optional)" autocomplete="email">
-        <button class="btn-primary" onclick="submitLead('hero')">Submit My Info</button>
-      </div>
-
-      <div class="lead-success" id="hero-success">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
-        <span>You're all set. Our team will be in touch soon.</span>
-      </div>
-    </div>
-
-    <div class="panel-trust"><b>★★★★★</b>Trusted by homeowners across Milwaukee, Madison &amp; beyond</div>
-  </div>
-
-</aside>
-
-<!-- ═══════ THE RECORD ═══════ -->
-<main class="record">
-  <section class="reveal">
-    <div class="record-label">How it works</div>
-    <div class="ledger-row">
-      <div class="ledger-num">01</div>
-      <div>
-        <h3>Tell us about the property</h3>
-        <p>One minute, any condition. Nothing to clean, stage, or repair.</p>
-      </div>
-    </div>
-    <div class="ledger-row">
-      <div class="ledger-num">02</div>
-      <div>
-        <h3>Receive your offer</h3>
-        <p>A straightforward number within 24 hours. No obligation.</p>
-      </div>
-    </div>
-    <div class="ledger-row">
-      <div class="ledger-num">03</div>
-      <div>
-        <h3>Close on your date</h3>
-        <p>Seven days or sixty. We handle the paperwork and cover closing costs.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="reveal">
-    <div class="record-label">The Homevly difference</div>
-    <div class="diff-row">No agent commissions, ever</div>
-    <div class="diff-row">No repairs, cleaning, or showings</div>
-    <div class="diff-row">We pay cash, so nothing falls through</div>
-    <div class="diff-row">You choose the closing date</div>
-  </section>
-
-  <section class="reveal">
-    <div class="record-label">From our homeowners</div>
-    <p class="pull-quote">They gave me a fair price in one day and we closed in two weeks. They saved my credit.</p>
-    <div class="quote-attr"><b>Marcus T.</b> · Milwaukee, WI</div>
-    <br>
-    <a href="reviews.html" class="quote-more">Read more reviews</a>
-  </section>
-
-  <section class="reveal">
-    <div class="record-label">Whatever the situation</div>
-    <a href="foreclosure-help.html" class="situation">
-      <h3>Facing foreclosure</h3><span>→</span>
-    </a>
-    <a href="inherited-property.html" class="situation">
-      <h3>Inherited a property</h3><span>→</span>
-    </a>
-    <a href="sell-home-fast.html" class="situation">
-      <h3>Need to sell fast</h3><span>→</span>
-    </a>
-  </section>
-
-  <section class="reveal">
-    <div class="record-label">Service areas</div>
-    <a href="sell-my-house-fast-milwaukee.html" class="situation">
-      <h3>Milwaukee</h3><span>→</span>
-    </a>
-    <a href="sell-my-house-fast-madison.html" class="situation">
-      <h3>Madison</h3><span>→</span>
-    </a>
-    <a href="sell-my-house-fast-wauwatosa.html" class="situation">
-      <h3>Wauwatosa</h3><span>→</span>
-    </a>
-    <a href="sell-my-house-fast-west-allis.html" class="situation">
-      <h3>West Allis</h3><span>→</span>
-    </a>
-  </section>
-
-  <footer class="record-foot">
-    <div class="cols">
-      <div>
-        <h4>Company</h4>
-        <a href="about.html">About Us</a>
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a href="index.html" class="brand">Home<span>vly</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#areas">Where We Buy</a>
         <a href="how-it-works.html">How It Works</a>
-        <a href="contact.html">Contact</a>
-      </div>
-      <div>
-        <h4>Sellers</h4>
-        <a href="get-cash-offer.html">Get a Cash Offer</a>
-        <a href="sell-home-fast.html">Sell My Home Fast</a>
-        <a href="foreclosure-help.html">Foreclosure Help</a>
-      </div>
-      <div>
-        <h4>Service Areas</h4>
-        <a href="sell-my-house-fast-milwaukee.html">Milwaukee</a>
-        <a href="sell-my-house-fast-madison.html">Madison</a>
-        <a href="sell-my-house-fast-wauwatosa.html">Wauwatosa</a>
-        <a href="sell-my-house-fast-west-allis.html">West Allis</a>
-      </div>
-      <div>
-        <h4>Resources</h4>
+        <a href="#situations">Who We Help</a>
+        <a href="about.html">About</a>
         <a href="faq.html">FAQ</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="https://www.facebook.com/profile.php?id=61586917949416" target="_blank" rel="noopener noreferrer" class="fb" aria-label="Homevly on Facebook">f</a>
+        <a href="#offer" class="nav-cta">Get My Offer</a>
+        <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span></button>
+      </nav>
+    </div>
+
+    <div class="mmenu" id="mmenu" hidden>
+    <a href="#areas">Where We Buy</a>
+    <a href="how-it-works.html">How It Works</a>
+    <a href="#situations">Who We Help</a>
+    <a href="about.html">About</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">Contact</a>
+    <a href="https://www.facebook.com/profile.php?id=61586917949416" target="_blank" rel="noopener noreferrer">Facebook</a>
+  </div>
+
+    <div class="hero-grid">
+      <div>
+        <h1>Sell your Wisconsin home as-is, <em>for cash, on your timeline.</em></h1>
+        <p class="hero-sub">No repairs, no agents, no open houses. Tell us about the property and you'll have a written cash offer within one business day, with a closing date you choose.</p>
+        <ul class="hero-points">
+          <li>Written offer in 24 hours</li>
+          <li>No commissions or fees</li>
+          <li>Any condition, as-is</li>
+          <li>Close in as few as 7 days</li>
+        </ul>
+      </div>
+
+      <div class="form-card" id="offer">
+        <h3>Get your cash offer</h3>
+        <div class="step-note" id="step-note">Step 1 of 2</div>
+        <div class="progress"><div id="bar"></div></div>
+
+        <div class="step1" id="step1">
+          <input class="field" id="f-street" placeholder="Street address" aria-label="Street address" autocomplete="street-address">
+          <input class="field" id="f-city" placeholder="City" aria-label="City" autocomplete="address-level2">
+          <input class="field" id="f-zip" placeholder="ZIP code" aria-label="ZIP code" autocomplete="postal-code" inputmode="numeric">
+          <button class="btn" onclick="nextStep()">Next</button>
+        </div>
+
+        <div class="step2" id="step2">
+          <input class="field" id="f-name" placeholder="Full name" aria-label="Full name" autocomplete="name">
+          <input class="field" id="f-phone" placeholder="Phone number" aria-label="Phone number" autocomplete="tel" type="tel">
+          <input class="field" id="f-email" placeholder="Email (optional)" aria-label="Email (optional)" autocomplete="email" type="email">
+          <div class="btn-row">
+            <button class="btn btn-ghost" onclick="prevStep()">Back</button>
+            <button class="btn gold" id="submit-btn" onclick="submitLead()">Get My Offer</button>
+          </div>
+        </div>
+
+        <div class="done" id="done">
+          <h4>You're all set.</h4>
+          <p>We'll reach out shortly to talk through your property.</p>
+        </div>
+
+        <p class="safe">Your information stays private and is never sold.</p>
       </div>
     </div>
-    <p class="fine">© 2026 Homevly. Southern Wisconsin's trusted home buying experts.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- PROCESS -->
+  <section class="block reveal" style="border-top:none;">
+    <div class="label">How it works</div>
+    <h2 class="title">Three steps. <em>No surprises.</em></h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Tell us about the property</h3>
+        <p>Share your address and a few details about the house and your situation. It takes a few minutes and there's no obligation.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>Receive a written cash offer</h3>
+        <p>We review the property and send a clear number, usually within one business day. No repair requests and no hidden deductions.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>Close when you're ready</h3>
+        <p>Accept and pick your date, as soon as 7 days out or later if you need time. We cover closing costs and you leave with cash.</p>
+      </div>
+    </div>
+    <a href="#offer" class="text-link">Start with step one</a>
+  </section>
+
+  <!-- SITUATIONS -->
+  <section class="block reveal" id="situations">
+    <div class="sec-head">
+      <div>
+        <div class="label">Who we help</div>
+        <h2 class="title">Whatever brought you here, <em>there's a way forward.</em></h2>
+      </div>
+      <p class="lead">Choose the situation closest to yours.</p>
+    </div>
+    <div class="sit-board">
+      <div class="sb-tabs" role="tablist" aria-label="Seller situations">
+        <button class="sb-tab active" role="tab" aria-selected="true" aria-controls="sb-inherit" id="tab-inherit" data-k="inherit">
+          <span class="sb-n">01</span><span class="sb-t"><b>Inherited a house</b><small>Probate, out-of-state family, decades of upkeep</small></span>
+        </button>
+        <button class="sb-tab" role="tab" aria-selected="false" aria-controls="sb-fore" id="tab-fore" data-k="fore">
+          <span class="sb-n">02</span><span class="sb-t"><b>Facing foreclosure</b><small>Behind on payments, notices arriving</small></span>
+        </button>
+        <button class="sb-tab" role="tab" aria-selected="false" aria-controls="sb-div" id="tab-div" data-k="div">
+          <span class="sb-n">03</span><span class="sb-t"><b>Going through a divorce</b><small>One shared home, two futures</small></span>
+        </button>
+        <button class="sb-tab" role="tab" aria-selected="false" aria-controls="sb-move" id="tab-move" data-k="move">
+          <span class="sb-n">04</span><span class="sb-t"><b>Relocating</b><small>New job or new city, house left behind</small></span>
+        </button>
+        <button class="sb-tab" role="tab" aria-selected="false" aria-controls="sb-land" id="tab-land" data-k="land">
+          <span class="sb-n">05</span><span class="sb-t"><b>Done being a landlord</b><small>Rentals, duplexes, tenants in place</small></span>
+        </button>
+        <button class="sb-tab" role="tab" aria-selected="false" aria-controls="sb-rep" id="tab-rep" data-k="rep">
+          <span class="sb-n">06</span><span class="sb-t"><b>Needs major repairs</b><small>Roof, foundation, water damage, dated</small></span>
+        </button>
+      </div>
+      <div class="sb-stage">
+      <div class="sb-panel active" role="tabpanel" id="sb-inherit" aria-labelledby="tab-inherit">
+        <div class="sb-kicker">Situation 01</div>
+        <h3>Inherited a house</h3>
+        <p>A house you didn't plan on owning can arrive with probate paperwork, relatives in other states, and years of deferred maintenance, all at a time that's already hard. We buy inherited homes as they stand, contents included, and work around the estate's timeline so you don't have to manage the property.</p>
+        <ul><li>Sell with belongings still inside</li><li>Close while probate is in progress</li><li>Handled remotely if you live out of state</li></ul>
+        <div class="sb-actions"><a href="#offer" class="btn gold sb-btn">Get my cash offer</a><a href="inherited-property.html" class="sb-more">Selling an inherited house →</a></div>
+      </div>
+      <div class="sb-panel" role="tabpanel" id="sb-fore" aria-labelledby="tab-fore">
+        <div class="sb-kicker">Situation 02</div>
+        <h3>Facing foreclosure</h3>
+        <p>Falling behind doesn't mean you're out of options. Wisconsin foreclosures run through the courts, which usually leaves time to act, but every week counts. Selling before the process finishes can protect your credit and keep your remaining equity in your hands.</p>
+        <ul><li>Close in as few as 7 days</li><li>Keep the equity instead of losing it</li><li>Confidential from the first call</li></ul>
+        <div class="sb-actions"><a href="#offer" class="btn gold sb-btn">Get my cash offer</a><a href="foreclosure-help.html" class="sb-more">Selling before foreclosure →</a></div>
+      </div>
+      <div class="sb-panel" role="tabpanel" id="sb-div" aria-labelledby="tab-div">
+        <div class="sb-kicker">Situation 03</div>
+        <h3>Going through a divorce</h3>
+        <p>Deciding what to do with a shared home is often the hardest part of separating. A cash sale gives both people one clear number and a firm closing date, without months of coordinating repairs, showings, and price cuts together.</p>
+        <ul><li>One written number for both parties</li><li>No showings to coordinate</li><li>A fixed closing date you agree on</li></ul>
+        <div class="sb-actions"><a href="#offer" class="btn gold sb-btn">Get my cash offer</a><a href="get-cash-offer.html" class="sb-more">Get a clear number →</a></div>
+      </div>
+      <div class="sb-panel" role="tabpanel" id="sb-move" aria-labelledby="tab-move">
+        <div class="sb-kicker">Situation 04</div>
+        <h3>Relocating</h3>
+        <p>When the next chapter is somewhere else, an unsold house means carrying two sets of bills. We handle most of the process remotely and set the closing around your move date.</p>
+        <ul><li>Close before or after you move</li><li>Paperwork handled remotely</li><li>No double housing payments</li></ul>
+        <div class="sb-actions"><a href="#offer" class="btn gold sb-btn">Get my cash offer</a><a href="sell-home-fast.html" class="sb-more">Selling on a deadline →</a></div>
+      </div>
+      <div class="sb-panel" role="tabpanel" id="sb-land" aria-labelledby="tab-land">
+        <div class="sb-kicker">Situation 05</div>
+        <h3>Done being a landlord</h3>
+        <p>When repairs outpace the rent and managing tenants has become a second job, it may be time to sell. We buy single-family rentals and duplexes with tenants in place, so there are no units to empty and no showings to schedule.</p>
+        <ul><li>Sell with tenants still living there</li><li>No vacancy or turnover required</li><li>Code issues and deferred repairs are fine</li></ul>
+        <div class="sb-actions"><a href="#offer" class="btn gold sb-btn">Get my cash offer</a><a href="get-cash-offer.html" class="sb-more">Selling a rental →</a></div>
+      </div>
+      <div class="sb-panel" role="tabpanel" id="sb-rep" aria-labelledby="tab-rep">
+        <div class="sb-kicker">Situation 06</div>
+        <h3>Needs major repairs</h3>
+        <p>Foundation trouble, a failing roof, water damage, or a home that hasn't been touched in decades can stop a traditional sale cold. We price the work into our offer up front, so you never spend money fixing a house you're about to leave.</p>
+        <ul><li>No repairs, cleaning, or staging</li><li>Inspection surprises don't kill the deal</li><li>Repairs factored into one clear offer</li></ul>
+        <div class="sb-actions"><a href="#offer" class="btn gold sb-btn">Get my cash offer</a><a href="get-cash-offer.html" class="sb-more">Selling as-is →</a></div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- DIRECT (dark band) -->
+<section class="dark reveal">
+  <div class="wrap" style="padding:96px 40px;">
+    <div class="direct">
+      <div>
+        <div class="label">Working with Homevly</div>
+        <h2 class="title">You talk directly to <em>the person making the offer.</em></h2>
+        <p class="lead">No call center and no runaround. When you reach out, you're speaking with the decision maker from the first conversation to closing day. And if selling to us isn't the right fit for your situation, we'll tell you.</p>
+      </div>
+      <ul class="direct-list">
+        <li><b>i.</b>One point of contact from start to finish</li>
+        <li><b>ii.</b>A clear explanation of how we arrived at your number</li>
+        <li><b>iii.</b>Honest advice, even when listing would serve you better</li>
+        <li><b>iv.</b>Every conversation kept confidential</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <!-- AREAS -->
+  <section class="block reveal" id="areas" style="border-top:none;">
+    <div class="sec-head">
+      <div>
+        <div class="label">Where we buy</div>
+        <h2 class="title">Buying homes across <em>Southern Wisconsin.</em></h2>
+      </div>
+      <p class="lead">Select a city to see it on the map.</p>
+    </div>
+    <div class="map-board">
+      <div class="area-board" id="area-board"></div>
+      <div class="map-frame">
+        <div id="map" role="region" aria-label="Map of Homevly service areas"></div>
+        <div class="map-legend"><span><i class="lg lg-page"></i>Local page</span><span><i class="lg"></i>We buy here</span></div>
+      </div>
+    </div>
+    <p class="areas-note">Don't see your city? <a href="#offer">Send us your address</a> and we'll tell you if we can help.</p>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="block reveal">
+    <div class="label">Why a local cash buyer</div>
+    <h2 class="title">A simpler sale, <em>start to finish.</em></h2>
+    <div class="benefits">
+      <div class="benefit"><h4>No commissions</h4><p>No agent fees taken out of your proceeds.</p></div>
+      <div class="benefit"><h4>Sold as-is</h4><p>Skip the cleaning, repairs, and showings.</p></div>
+      <div class="benefit"><h4>Wisconsin based</h4><p>We work in the communities we buy in.</p></div>
+      <div class="benefit"><h4>Fast offers</h4><p>A written number within one business day.</p></div>
+      <div class="benefit"><h4>Your closing date</h4><p>Move on a schedule that works for you.</p></div>
+      <div class="benefit"><h4>No bank approvals</h4><p>Cash purchase, so no financing to fall through.</p></div>
+      <div class="benefit"><h4>Closing costs covered</h4><p>We pay standard closing costs.</p></div>
+      <div class="benefit"><h4>No pressure</h4><p>Every offer is free and comes with no obligation.</p></div>
+    </div>
+  </section>
+
+  <!-- WHEN -->
+  <section class="block reveal">
+    <div class="label">Is now the right time?</div>
+    <h2 class="title">When homeowners <em>usually reach out.</em></h2>
+    <div class="when">
+      <div>
+        <h3>You're only starting to think about it</h3>
+        <p>That's when most people contact us. You'll get real numbers to weigh against listing, so you can decide with facts instead of guesses.</p>
+      </div>
+      <div>
+        <h3>You listed and it didn't sell</h3>
+        <p>If the house sat for months or a buyer's financing fell apart, a cash sale gives you certainty the market didn't.</p>
+      </div>
+      <div>
+        <h3>You're working against a deadline</h3>
+        <p>A foreclosure date, a job start, a purchase you need to close on. We can move as quickly as your situation requires.</p>
+      </div>
+      <div>
+        <h3>You don't know what it's worth</h3>
+        <p>Your offer comes with a plain explanation of how we got there. It costs nothing and you're free to walk away.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <div class="final reveal">
+    <h2>Your next step <em>takes two minutes.</em></h2>
+    <p>Whether you're ready to sell this month or just want to know your options, the offer is free and there's never an obligation.</p>
+    <a href="#offer" class="btn gold">Get My Cash Offer</a>
+  </div>
+
+  <footer>
+    <div class="fcols">
+      <div><h4>Company</h4><a href="about.html">About Us</a><a href="how-it-works.html">How It Works</a><a href="contact.html">Contact</a></div>
+      <div><h4>Sellers</h4><a href="get-cash-offer.html">Get a Cash Offer</a><a href="sell-home-fast.html">Sell My Home Fast</a><a href="foreclosure-help.html">Foreclosure Help</a><a href="inherited-property.html">Inherited Property</a></div>
+      <div><h4>Service Areas</h4><a href="sell-my-house-fast-milwaukee.html">Milwaukee</a><a href="sell-my-house-fast-madison.html">Madison</a><a href="sell-my-house-fast-wauwatosa.html">Wauwatosa</a><a href="sell-my-house-fast-west-allis.html">West Allis</a></div>
+      <div><h4>Resources</h4><a href="faq.html">FAQ</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></div>
+    </div>
+    <p class="fine">&copy; 2026 Homevly. info@homevly.com</p>
   </footer>
 </main>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
-  // Lead capture - Step 1
-  function showContactForm(src) {
-    const input = document.getElementById(src + '-address');
-    const address = input.value.trim();
-    input.classList.remove('error');
-    if (!address) {
-      input.classList.add('error');
-      input.placeholder = 'Please enter your address';
-      input.focus();
-      return;
-    }
-    document.getElementById(src + '-form').style.display = 'none';
-    document.getElementById(src + '-address-display').textContent = address;
-    document.getElementById(src + '-step2').classList.add('show');
-    document.getElementById(src + '-name').focus();
+  const $ = id => document.getElementById(id);
+  function nextStep() {
+    const req = [$('f-street'), $('f-city'), $('f-zip')];
+    let ok = true;
+    req.forEach(f => { f.classList.toggle('error', !f.value.trim()); if (!f.value.trim()) ok = false; });
+    if (!ok) return;
+    $('step1').style.display = 'none';
+    $('step2').style.display = 'block';
+    $('step-note').textContent = 'Step 2 of 2';
+    $('bar').style.width = '100%';
+    $('f-name').focus();
   }
-
-  // Lead capture - Step 2 (Formspree)
-  function submitLead(src) {
-    const address = document.getElementById(src + '-address').value.trim();
-    const name = document.getElementById(src + '-name');
-    const phone = document.getElementById(src + '-phone');
-    const email = document.getElementById(src + '-email');
-    const submitBtn = document.querySelector('#' + src + '-step2 button');
-    [name, phone].forEach(f => f.classList.remove('error'));
-    let valid = true;
-    if (!name.value.trim()) { name.classList.add('error'); valid = false; }
-    if (!phone.value.trim()) { phone.classList.add('error'); valid = false; }
-    if (!valid) return;
-    submitBtn.disabled = true;
-    submitBtn.textContent = 'Submitting...';
+  function prevStep() {
+    $('step2').style.display = 'none';
+    $('step1').style.display = 'block';
+    $('step-note').textContent = 'Step 1 of 2';
+    $('bar').style.width = '50%';
+  }
+  function submitLead() {
+    const name = $('f-name'), phone = $('f-phone');
+    let ok = true;
+    [name, phone].forEach(f => { f.classList.toggle('error', !f.value.trim()); if (!f.value.trim()) ok = false; });
+    if (!ok) return;
+    const btn = $('submit-btn'); btn.disabled = true; btn.textContent = 'Sending...';
+    const address = `${$('f-street').value.trim()}, ${$('f-city').value.trim()}, WI ${$('f-zip').value.trim()}`;
     fetch('https://formspree.io/f/xdawlkkr', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ address, name: name.value.trim(), phone: phone.value.trim(), email: email.value.trim(), submitted: new Date().toISOString() })
-    }).then(res => {
-      if (res.ok) {
-        document.getElementById(src + '-step2').classList.remove('show');
-        document.getElementById(src + '-step2').style.display = 'none';
-        document.getElementById(src + '-success').classList.add('show');
-      } else {
-        submitBtn.disabled = false;
-        submitBtn.textContent = "Submit My Info";
-        alert('Something went wrong. Please try again.');
-      }
-    }).catch(() => {
-      submitBtn.disabled = false;
-      submitBtn.textContent = "Submit My Info";
-      alert('Connection error. Please try again.');
-    });
+      body: JSON.stringify({ address, name: name.value.trim(), phone: phone.value.trim(), email: $('f-email').value.trim(), submitted: new Date().toISOString() })
+    }).then(r => {
+      if (!r.ok) throw 0;
+      $('step2').style.display = 'none'; $('done').style.display = 'block';
+      if (window.gtag) gtag('event', 'generate_lead', { form: 'homepage_offer' });
+      $('step-note').textContent = 'Complete';
+    }).catch(() => { btn.disabled = false; btn.textContent = 'Get My Offer'; alert('Something went wrong. Please try again.'); });
   }
 
-  // Enter key support
-  document.querySelectorAll('.address-input').forEach(input => {
-    input.addEventListener('keydown', e => { if (e.key === 'Enter') showContactForm('hero'); });
-    input.addEventListener('input', () => { input.classList.remove('error'); input.placeholder = 'Enter your property address'; });
-  });
-  document.querySelectorAll('.lead-field').forEach(field => {
-    field.addEventListener('keydown', e => { if (e.key === 'Enter') submitLead('hero'); });
-    field.addEventListener('input', () => field.classList.remove('error'));
+  // Situation board
+  document.querySelectorAll('.sb-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.sb-tab').forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      document.querySelectorAll('.sb-panel').forEach(p => p.classList.remove('active'));
+      tab.classList.add('active'); tab.setAttribute('aria-selected','true');
+      $('sb-' + tab.dataset.k).classList.add('active');
+    });
   });
 
-  // Scroll reveal
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('in-view'); });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  // Service area map
+  const AREAS = [
+    { g: 'Milwaukee County', n: 'Milwaukee', ll: [43.0389, -87.9065], url: 'sell-my-house-fast-milwaukee.html' },
+    { g: 'Milwaukee County', n: 'Wauwatosa', ll: [43.0495, -88.0076], url: 'sell-my-house-fast-wauwatosa.html' },
+    { g: 'Milwaukee County', n: 'West Allis', ll: [43.0167, -88.0070], url: 'sell-my-house-fast-west-allis.html' },
+    { g: 'Milwaukee County', n: 'Greenfield', ll: [42.9614, -88.0126] },
+    { g: 'Milwaukee County', n: 'Cudahy', ll: [42.9597, -87.8615] },
+    { g: 'Milwaukee County', n: 'South Milwaukee', ll: [42.9106, -87.8606] },
+    { g: 'Milwaukee County', n: 'Oak Creek', ll: [42.8858, -87.8631] },
+    { g: 'Waukesha County', n: 'Brookfield', ll: [43.0606, -88.1065] },
+    { g: 'Waukesha County', n: 'Waukesha', ll: [43.0117, -88.2315] },
+    { g: 'Racine & Kenosha', n: 'Racine', ll: [42.7261, -87.7829] },
+    { g: 'Racine & Kenosha', n: 'Kenosha', ll: [42.5847, -87.8212] },
+    { g: 'Dane & Rock County', n: 'Madison', ll: [43.0731, -89.4012], url: 'sell-my-house-fast-madison.html' },
+    { g: 'Dane & Rock County', n: 'Middleton', ll: [43.0972, -89.5043] },
+    { g: 'Dane & Rock County', n: 'Fitchburg', ll: [42.9608, -89.4698] },
+    { g: 'Dane & Rock County', n: 'Sun Prairie', ll: [43.1836, -89.2137] },
+    { g: 'Dane & Rock County', n: 'Janesville', ll: [42.6828, -89.0187] },
+  ];
+
+  const board = $('area-board');
+  const groups = {};
+  AREAS.forEach(a => { (groups[a.g] = groups[a.g] || []).push(a); });
+  Object.entries(groups).forEach(([g, list]) => {
+    const wrap = document.createElement('div'); wrap.className = 'ab-group';
+    wrap.innerHTML = '<h4>' + g + '</h4>';
+    list.forEach(a => {
+      const b = document.createElement('button');
+      b.className = 'ab-item' + (a.url ? ' has-page' : '');
+      b.innerHTML = '<span>' + a.n + '</span><em>' + (a.url ? 'Local page' : 'We buy here') + '</em>';
+      b.addEventListener('click', () => focusArea(a, true));
+      a.btn = b; wrap.appendChild(b);
+    });
+    board.appendChild(wrap);
+  });
+
+  let map, active;
+  if (window.L) {
+    map = L.map('map', { scrollWheelZoom: false, zoomControl: true }).setView([42.95, -88.6], 8);
+    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+      attribution: '&copy; OpenStreetMap contributors &copy; CARTO', subdomains: 'abcd', maxZoom: 18
+    }).addTo(map);
+    AREAS.forEach(a => {
+      const icon = L.divIcon({ className: '', html: '<div class="bubble' + (a.url ? ' page' : '') + '"><div class="dot"></div></div>', iconSize: [18, 18], iconAnchor: [9, 9] });
+      a.marker = L.marker(a.ll, { icon, title: a.n, keyboard: true }).addTo(map);
+      const link = a.url ? '<a href="' + a.url + '">View ' + a.n + ' page →</a>' : '<a href="#offer">Get a cash offer →</a>';
+      a.marker.bindPopup('<div class="pop"><h5>' + a.n + '</h5><small>' + a.g + '</small>' + link + '</div>', { closeButton: false, offset: [0, -6] });
+      a.marker.on('click', () => focusArea(a, false));
+    });
+    map.fitBounds(L.latLngBounds(AREAS.map(a => a.ll)), { padding: [40, 40] });
+  }
+
+  function focusArea(a, fly) {
+    if (active) { active.btn.classList.remove('active'); active.marker && active.marker.getElement() && active.marker.getElement().querySelector('.bubble').classList.remove('active'); }
+    active = a;
+    a.btn.classList.add('active');
+    a.btn.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    if (!map) return;
+    const el = a.marker.getElement(); if (el) el.querySelector('.bubble').classList.add('active');
+    if (fly) map.flyTo(a.ll, 11, { duration: 0.8 });
+    a.marker.openPopup();
+  }
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 </script>
 
+<script>
+  (function(){ var b=document.getElementById('menu-btn'), m=document.getElementById('mmenu'); if(!b) return;
+    b.addEventListener('click', function(){ var o=m.hasAttribute('hidden'); if(o) m.removeAttribute('hidden'); else m.setAttribute('hidden',''); b.setAttribute('aria-expanded', String(o)); b.classList.toggle('open', o); });
+    m.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ m.setAttribute('hidden',''); b.setAttribute('aria-expanded','false'); b.classList.remove('open'); }); });
+  })();
+</script>
 </body>
 </html>
