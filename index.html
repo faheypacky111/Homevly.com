@@ -740,9 +740,17 @@ footer { border-top: 1px solid var(--line); padding: 52px 0 44px; }
   let map, active;
   if (window.L) {
     map = L.map('map', { scrollWheelZoom: false, zoomControl: true }).setView([42.95, -88.6], 8);
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-      attribution: '&copy; OpenStreetMap contributors &copy; CARTO', subdomains: 'abcd', maxZoom: 18
-    }).addTo(map);
+    // Primary: Esri Light Gray (free, no key). Backup: OpenStreetMap.
+    const esriAttr = 'Tiles &copy; Esri - Esri, HERE, Garmin, &copy; OpenStreetMap contributors';
+    const base = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', { attribution: esriAttr, maxZoom: 16 }).addTo(map);
+    const labels = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16 }).addTo(map);
+    let errors = 0, switched = false;
+    base.on('tileerror', () => {
+      if (switched || ++errors < 4) return;
+      switched = true;
+      map.removeLayer(base); map.removeLayer(labels);
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; OpenStreetMap contributors', maxZoom: 18 }).addTo(map);
+    });
     AREAS.forEach(a => {
       const icon = L.divIcon({ className: '', html: '<div class="bubble' + (a.url ? ' page' : '') + '"><div class="dot"></div></div>', iconSize: [18, 18], iconAnchor: [9, 9] });
       a.marker = L.marker(a.ll, { icon, title: a.n, keyboard: true }).addTo(map);
@@ -750,7 +758,11 @@ footer { border-top: 1px solid var(--line); padding: 52px 0 44px; }
       a.marker.bindPopup('<div class="pop"><h5>' + a.n + '</h5><small>' + a.g + '</small>' + link + '</div>', { closeButton: false, offset: [0, -6] });
       a.marker.on('click', () => focusArea(a, false));
     });
-    map.fitBounds(L.latLngBounds(AREAS.map(a => a.ll)), { padding: [40, 40] });
+    const fit = () => { map.invalidateSize(); map.fitBounds(L.latLngBounds(AREAS.map(a => a.ll)), { padding: [40, 40] }); };
+    fit();
+    window.addEventListener('load', fit);
+    new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { setTimeout(fit, 350); o.disconnect(); } }, { threshold: 0.2 }).observe($('map'));
+    let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => map.invalidateSize(), 200); });
   }
 
   function focusArea(a, fly) {
