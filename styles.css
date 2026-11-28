@@ -562,3 +562,10 @@ body {
   .bar-nav .bar-fb { display: none !important; }
   .bar-cta { padding: 12px 16px !important; }
 }
+
+.bar-tel { color: var(--parchment) !important; font-weight: 600; padding: 12px 0; }
+.bar-tel:hover { color: var(--brass-bright) !important; }
+.offer-block .call-alt { position: relative; margin-top: 18px; font-size: 14px; color: rgba(246,243,236,0.6); }
+.offer-block .call-alt a { color: var(--brass-bright); font-weight: 600; text-decoration: none; display: inline-block; padding: 10px 0; }
+.record-foot .fine a { color: inherit; text-decoration: none; }
+@media (max-width: 1100px) { .bar-nav .bar-tel { display: none; } }
