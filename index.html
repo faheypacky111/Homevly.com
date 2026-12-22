@@ -97,6 +97,14 @@
     },
     {
       "@type": "City",
+      "name": "Franklin",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Wisconsin"
+      }
+    },
+    {
+      "@type": "City",
       "name": "Menomonee Falls",
       "containedInPlace": {
         "@type": "State",
@@ -200,8 +208,10 @@
   "telephone": "+1-262-384-5126"
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <style>
 :root {
   --pine: #0F1F16;
@@ -477,6 +487,7 @@ footer { border-top: 1px solid var(--line); padding: 52px 0 44px; }
   .final { padding: 52px 24px; margin: 64px 0; }
   .nav { gap: 18px; }
 }
+.leaflet-control-attribution a { text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -538,6 +549,7 @@ footer { border-top: 1px solid var(--line); padding: 52px 0 44px; }
           <input class="field" id="f-name" placeholder="Full name" aria-label="Full name" autocomplete="name">
           <input class="field" id="f-phone" placeholder="Phone number" aria-label="Phone number" autocomplete="tel" type="tel">
           <input class="field" id="f-email" placeholder="Email (optional)" aria-label="Email (optional)" autocomplete="email" type="email">
+          <div class="sr-only" aria-hidden="true"><label for="f-gotcha">Leave this field empty</label><input type="text" id="f-gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
           <div class="btn-row">
             <button class="btn btn-ghost" onclick="prevStep()">Back</button>
             <button class="btn gold" id="submit-btn" onclick="submitLead()">Get My Offer</button>
@@ -557,7 +569,8 @@ footer { border-top: 1px solid var(--line); padding: 52px 0 44px; }
   </div>
 </header>
 
-<main class="wrap">
+<main id="main">
+<div class="wrap">
 
   <!-- PROCESS -->
   <section class="block reveal" style="border-top:none;">
@@ -660,7 +673,7 @@ footer { border-top: 1px solid var(--line); padding: 52px 0 44px; }
     </div>
   </section>
 
-</main>
+</div>
 
 <!-- DIRECT (dark band) -->
 <section class="dark reveal">
@@ -681,7 +694,7 @@ footer { border-top: 1px solid var(--line); padding: 52px 0 44px; }
   </div>
 </section>
 
-<main class="wrap">
+<div class="wrap">
 
   <!-- AREAS -->
   <section class="block reveal" id="areas" style="border-top:none;">
@@ -749,18 +762,21 @@ footer { border-top: 1px solid var(--line); padding: 52px 0 44px; }
     <div class="final-actions"><a href="#offer" class="btn gold">Get My Cash Offer</a><a href="tel:+12623845126" class="btn btn-line" onclick="if(window.gtag)gtag('event','phone_click')">Call (262) 384-5126</a></div>
   </div>
 
+</div>
+</main>
+<div class="wrap">
   <footer>
     <div class="fcols">
       <div><h4>Company</h4><a href="about.html">About Us</a><a href="how-it-works.html">How It Works</a><a href="contact.html">Contact</a></div>
       <div><h4>Sellers</h4><a href="get-cash-offer.html">Get a Cash Offer</a><a href="sell-home-fast.html">Sell My Home Fast</a><a href="foreclosure-help.html">Foreclosure Help</a><a href="inherited-property.html">Inherited Property</a></div>
-      <div><h4>Service Areas</h4><a href="sell-my-house-fast-milwaukee.html">Milwaukee</a><a href="sell-my-house-fast-madison.html">Madison</a><a href="sell-my-house-fast-wauwatosa.html">Wauwatosa</a><a href="sell-my-house-fast-west-allis.html">West Allis</a><a href="sell-my-house-fast-menomonee-falls.html">Menomonee Falls</a><a href="sell-my-house-fast-new-berlin.html">New Berlin</a><a href="sell-my-house-fast-beloit.html">Beloit</a></div>
+      <div><h4>Service Areas</h4><a href="sell-my-house-fast-milwaukee.html">Milwaukee</a><a href="sell-my-house-fast-madison.html">Madison</a><a href="sell-my-house-fast-wauwatosa.html">Wauwatosa</a><a href="sell-my-house-fast-west-allis.html">West Allis</a><a href="sell-my-house-fast-menomonee-falls.html">Menomonee Falls</a><a href="sell-my-house-fast-new-berlin.html">New Berlin</a><a href="sell-my-house-fast-south-milwaukee.html">South Milwaukee</a><a href="sell-my-house-fast-franklin.html">Franklin</a><a href="sell-my-house-fast-beloit.html">Beloit</a></div>
       <div><h4>Resources</h4><a href="faq.html">FAQ</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></div>
     </div>
     <p class="fine">&copy; 2026 Homevly. <a href="tel:+12623845126" onclick="if(window.gtag)gtag('event','phone_click')">(262) 384-5126</a> · info@homevly.com</p>
   </footer>
-</main>
+</div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="vendor/leaflet/leaflet.js"></script>
 <script>
   const $ = id => document.getElementById(id);
   function nextStep() {
@@ -786,12 +802,13 @@ footer { border-top: 1px solid var(--line); padding: 52px 0 44px; }
     [name, phone].forEach(f => { f.classList.toggle('error', !f.value.trim()); if (!f.value.trim()) ok = false; });
     if (phone.value.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, '').length !== 10) { phone.classList.add('error'); phone.setAttribute('placeholder', 'Enter a 10-digit phone number'); ok = false; }
     if (!ok) return;
+    if ($('f-gotcha').value) { $('step2').style.display = 'none'; $('done').style.display = 'block'; return; }
     const btn = $('submit-btn'); btn.disabled = true; btn.textContent = 'Sending...';
     const address = `${$('f-street').value.trim()}, ${$('f-city').value.trim()}, WI ${$('f-zip').value.trim()}`;
     fetch('https://formspree.io/f/xdawlkkr', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ address, name: name.value.trim(), phone: phone.value.trim(), email: $('f-email').value.trim(), submitted: new Date().toISOString() })
+      body: JSON.stringify({ address, name: name.value.trim(), phone: phone.value.trim(), email: $('f-email').value.trim(), _gotcha: '', submitted: new Date().toISOString() })
     }).then(r => {
       if (!r.ok) throw 0;
       $('step2').style.display = 'none'; $('done').style.display = 'block';
@@ -817,8 +834,9 @@ footer { border-top: 1px solid var(--line); padding: 52px 0 44px; }
     { g: 'Milwaukee County', n: 'West Allis', ll: [43.0167, -88.0070], url: 'sell-my-house-fast-west-allis.html' },
     { g: 'Milwaukee County', n: 'Greenfield', ll: [42.9614, -88.0126] },
     { g: 'Milwaukee County', n: 'Cudahy', ll: [42.9597, -87.8615] },
-    { g: 'Milwaukee County', n: 'South Milwaukee', ll: [42.9106, -87.8606] },
+    { g: 'Milwaukee County', n: 'South Milwaukee', ll: [42.9106, -87.8606], url: 'sell-my-house-fast-south-milwaukee.html' },
     { g: 'Milwaukee County', n: 'Oak Creek', ll: [42.8858, -87.8631] },
+    { g: 'Milwaukee County', n: 'Franklin', ll: [42.8886, -88.0384], url: 'sell-my-house-fast-franklin.html' },
     { g: 'Waukesha County', n: 'Menomonee Falls', ll: [43.1789, -88.1173], url: 'sell-my-house-fast-menomonee-falls.html' },
     { g: 'Waukesha County', n: 'New Berlin', ll: [42.9764, -88.1084], url: 'sell-my-house-fast-new-berlin.html' },
     { g: 'Waukesha County', n: 'Brookfield', ll: [43.0606, -88.1065] },

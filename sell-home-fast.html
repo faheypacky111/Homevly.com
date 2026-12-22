@@ -29,6 +29,8 @@
   gtag('js', new Date());
   gtag('config', 'G-SFZNZRYNF2');
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
@@ -140,6 +142,14 @@
     {
       "@type": "City",
       "name": "Oak Creek",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Wisconsin"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Franklin",
       "containedInPlace": {
         "@type": "State",
         "name": "Wisconsin"
@@ -279,6 +289,7 @@
   </div>
 
 <div class="page">
+<main id="main">
   <div class="page-intro">
     <div class="page-eyebrow">Sellers · Southern Wisconsin</div>
     <h1>Sell your house fast<br><em>in Wisconsin.</em></h1>
@@ -356,7 +367,7 @@
     <div class="record-label">Service area</div>
     <h2>Where we buy houses in Wisconsin</h2>
     <p>We buy houses across Southern Wisconsin, from Madison to Milwaukee and down to the Illinois line. Cities with their own page have more detail on selling in that area. If you don't see your city listed but you're in Southern Wisconsin, reach out anyway.</p>
-    <div class="diff-row"><b>Milwaukee County.</b> <span><a href="sell-my-house-fast-milwaukee.html">Milwaukee</a>, <a href="sell-my-house-fast-wauwatosa.html">Wauwatosa</a>, <a href="sell-my-house-fast-west-allis.html">West Allis</a>, Greenfield, Cudahy, South Milwaukee, Oak Creek</span></div>
+    <div class="diff-row"><b>Milwaukee County.</b> <span><a href="sell-my-house-fast-milwaukee.html">Milwaukee</a>, <a href="sell-my-house-fast-wauwatosa.html">Wauwatosa</a>, <a href="sell-my-house-fast-west-allis.html">West Allis</a>, Greenfield, Cudahy, <a href="sell-my-house-fast-south-milwaukee.html">South Milwaukee</a>, Oak Creek, <a href="sell-my-house-fast-franklin.html">Franklin</a></span></div>
     <div class="diff-row"><b>Waukesha County.</b> <span><a href="sell-my-house-fast-menomonee-falls.html">Menomonee Falls</a>, <a href="sell-my-house-fast-new-berlin.html">New Berlin</a>, Brookfield, Waukesha</span></div>
     <div class="diff-row"><b>Racine and Kenosha.</b> <span>Racine, Kenosha</span></div>
     <div class="diff-row"><b>Dane County.</b> <span><a href="sell-my-house-fast-madison.html">Madison</a>, Middleton, Fitchburg, Sun Prairie</span></div>
@@ -408,6 +419,7 @@
         <input type="tel" class="lead-field" id="hero-phone" placeholder="Phone number" aria-label="Phone number" autocomplete="tel">
       </div>
       <input type="email" class="lead-field" id="hero-email" placeholder="Email address (optional)" aria-label="Email address (optional)" autocomplete="email">
+      <div class="sr-only" aria-hidden="true"><label for="hero-gotcha">Leave this field empty</label><input type="text" id="hero-gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
       <button class="btn-primary" onclick="submitLead('hero')">Submit My Info</button>
       <p class="consent">By submitting, you agree Homevly may call or text you about your property. Reply STOP to opt out.</p>
     </div>
@@ -418,6 +430,7 @@
     </div>
   </div>
 
+</main>
   <footer class="record-foot">
     <div class="cols">
       <div>
@@ -441,6 +454,8 @@
         <a href="sell-my-house-fast-west-allis.html">West Allis</a>
         <a href="sell-my-house-fast-menomonee-falls.html">Menomonee Falls</a>
         <a href="sell-my-house-fast-new-berlin.html">New Berlin</a>
+        <a href="sell-my-house-fast-south-milwaukee.html">South Milwaukee</a>
+        <a href="sell-my-house-fast-franklin.html">Franklin</a>
         <a href="sell-my-house-fast-beloit.html">Beloit</a>
       </div>
       <div>
@@ -476,12 +491,14 @@
     if (!name.value.trim()) { name.classList.add('error'); valid = false; }
     if (phone.value.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, '').length !== 10) { phone.classList.add('error'); phone.value = phone.value.trim(); phone.setAttribute('placeholder', 'Enter a 10-digit phone number'); valid = false; }
     if (!valid) return;
+    const gotcha = document.getElementById(src + '-gotcha');
+    if (gotcha && gotcha.value) { document.getElementById(src + '-step2').style.display = 'none'; document.getElementById(src + '-success').classList.add('show'); return; }
     submitBtn.disabled = true;
     submitBtn.textContent = 'Submitting...';
     fetch('https://formspree.io/f/xdawlkkr', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ address, name: name.value.trim(), phone: phone.value.trim(), email: email.value.trim(), submitted: new Date().toISOString() })
+      body: JSON.stringify({ address, name: name.value.trim(), phone: phone.value.trim(), email: email.value.trim(), _gotcha: '', submitted: new Date().toISOString() })
     }).then(res => {
       if (res.ok) {
         document.getElementById(src + '-step2').classList.remove('show');

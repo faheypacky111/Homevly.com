@@ -335,7 +335,8 @@ body {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 16px 18px;
+  padding: 0 18px;
+  min-height: 54px;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid var(--line-dark);
   border-radius: 5px;
@@ -344,13 +345,16 @@ body {
 
 .address-input-wrap:focus-within {
   border-color: var(--brass);
-  box-shadow: 0 0 0 3px rgba(168, 135, 77, 0.14);
+  box-shadow: 0 0 0 3px rgba(131, 102, 52, 0.14);
 }
 
 .address-input-wrap svg { width: 17px; height: 17px; color: var(--brass-bright); flex-shrink: 0; }
 
 .address-input {
   flex: 1;
+  align-self: stretch;
+  min-height: 52px;
+  padding: 0;
   border: none;
   outline: none;
   background: transparent;
@@ -359,7 +363,7 @@ body {
   color: var(--parchment);
 }
 
-.address-input::placeholder { color: rgba(246, 243, 236, 0.38); }
+.address-input::placeholder { color: rgba(246, 243, 236, 0.62); }
 .address-input.error { color: #E0A49C; }
 
 .btn-primary {
@@ -397,7 +401,7 @@ body {
   transition: border-color 0.25s;
 }
 
-.lead-field::placeholder { color: rgba(246, 243, 236, 0.38); }
+.lead-field::placeholder { color: rgba(246, 243, 236, 0.62); }
 .lead-field:focus { border-color: var(--brass); }
 .lead-field.error { border-color: #C46A5C; }
 
